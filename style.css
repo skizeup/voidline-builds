@@ -155,7 +155,7 @@ h3 { font-size: 1.25rem; margin: 0.4em 0; letter-spacing: 0.04em; }
 .portrait { transform: rotate(-1deg); }
 .dossier.flip .portrait { transform: rotate(1deg); }
 .portrait img { width: 100%; aspect-ratio: 480 / 550; object-fit: cover; }
-.portrait.sketch img { aspect-ratio: 356 / 440; }
+.portrait.sketch img { aspect-ratio: 323 / 412; }
 .dossier header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin-bottom: 0.6em; }
 .dossier h3 { font-size: clamp(2.4rem, 5vw, 3.4rem); margin: 0; font-style: italic; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink); line-height: 1; }
 .epithet { margin: 0; font-family: var(--hand); font-size: 1.25rem; color: var(--c); }
